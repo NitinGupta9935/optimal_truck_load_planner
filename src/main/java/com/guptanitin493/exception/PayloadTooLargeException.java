@@ -1,0 +1,8 @@
+package com.guptanitin493.exception;
+
+public class PayloadTooLargeException extends RuntimeException{
+
+    public PayloadTooLargeException(String message) {
+        super(message);
+    }
+}

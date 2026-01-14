@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  smartload-optimizer:
+    image: smartload-optimizer
+    build: .
+    ports:
+      - "8080:8080"
